@@ -3,7 +3,7 @@ GitHu:
 Para que serve: Permite armazenar projetos de código-fonte em repositórios públicos ou privados.
 Recursos:
 
-Histórico completo de alterações
+Histórico completo de alterações:
 Controle de versões
 Backup na nuvem
 Compartilhamento de código
