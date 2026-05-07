@@ -1,4 +1,4 @@
-GitHu:
+GitHub:
 
 Para que serve: Permite armazenar projetos de código-fonte em repositórios públicos ou privados.
 Recursos:
